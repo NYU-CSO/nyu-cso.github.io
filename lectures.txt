@@ -25,4 +25,4 @@ Architecture: Sequential impl;arch-cpu-simple.pdf; [PH]4.1-4.4;
 Architecture: Seq cont, Pipelining;arch-simple2-pipeline.pdf; [PH]4.1-4.4;
 Architecture: Pipelined impl;arch-cpu-pipeline.pdf; [PH]4.5-4.7;
 Cache;arch-mem.pdf;[PH] 5.1-5.4;
-Virtual Memory;arch-mem2.pdf;[PH] 5.1-5.4;
+Cache;arch-mem.pdf;[PH] 5.1-5.4;
